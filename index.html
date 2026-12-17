@@ -1,0 +1,1035 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Mama, dengan Cinta ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f7dce5;
+  --rose: #c77f96;
+  --dark: #985c73;
+  --cream: #fffaf6;
+  --text: #765661;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 8% 8%, #fff 0, transparent 27%),
+    radial-gradient(ellipse at 92% 25%, #f9dce6 0, transparent 25%),
+    radial-gradient(ellipse at 12% 72%, #fce9e7 0, transparent 26%),
+    linear-gradient(135deg, #fff8f6 0%, #fcecf0 48%, #fff8f0 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.container {
+  width: min(92%, 760px);
+  margin: 42px auto;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* PEMBUKA */
+
+.hero {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 65px 35px 55px;
+  border: 1px solid #f0d5df;
+  border-radius: 38px;
+  background:
+    radial-gradient(circle at 50% 0%, #fff 0, transparent 48%),
+    linear-gradient(145deg, rgba(255,255,255,.97), rgba(255,247,246,.96));
+  box-shadow: 0 24px 65px #a66d7e1c, inset 0 0 0 7px #fff9;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  position: absolute;
+  color: #e9bdc9;
+  font-family: Georgia, serif;
+  pointer-events: none;
+}
+
+.hero::before {
+  content: "✿";
+  top: 24px;
+  left: 28px;
+  font-size: 38px;
+  transform: rotate(-18deg);
+  opacity: .75;
+}
+
+.hero::after {
+  content: "♡";
+  right: 30px;
+  bottom: 24px;
+  font-size: 43px;
+  transform: rotate(12deg);
+  opacity: .75;
+}
+
+.bow {
+  font-size: 58px;
+  margin-bottom: 22px;
+  filter: drop-shadow(0 7px 8px #d99eae55);
+  animation: bowFloat 3s ease-in-out infinite;
+}
+
+@keyframes bowFloat {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-8px) rotate(3deg); }
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 9px 17px;
+  border: 1px solid #f2dce2;
+  border-radius: 40px;
+  background: #fff1f4;
+  color: #b47b8d;
+  font-size: 9px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+h1 {
+  font: italic clamp(39px, 7vw, 57px)/1.15 'Playfair Display', serif;
+  letter-spacing: -.8px;
+  color: var(--dark);
+  text-shadow: 0 4px 18px #d8a5b21c;
+  margin: 23px 0 17px;
+}
+
+.intro {
+  max-width: 430px;
+  margin: auto;
+  font-size: 13px;
+  line-height: 2;
+  color: #987984;
+}
+
+.open-btn {
+  position: relative;
+  overflow: hidden;
+  margin-top: 30px;
+  padding: 16px 30px;
+  border: 1px solid #d7a0af;
+  border-radius: 50px;
+  color: white;
+  background: linear-gradient(135deg, #dca6b5, #bd788f);
+  box-shadow: 0 10px 24px #c88b9e55;
+  font-weight: 600;
+  letter-spacing: .2px;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.open-btn:hover {
+  transform: translateY(-4px) scale(1.025);
+  box-shadow: 0 15px 30px #c88b9e66;
+}
+
+.open-btn:active {
+  transform: scale(.98);
+}
+
+.open-btn:disabled {
+  opacity: .8;
+  cursor: default;
+}
+
+.hint {
+  margin-top: 15px;
+  color: #b28b95;
+  font-size: 11px;
+  letter-spacing: .2px;
+}
+
+.decor {
+  margin-top: 28px;
+  color: #d7a0ad;
+  letter-spacing: 13px;
+  font-size: 17px;
+}
+
+/* SURAT */
+
+.letter {
+  display: none;
+  position: relative;
+  margin-top: 28px;
+  padding: 48px 42px;
+  border: 1px solid #efd8df;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 100% 0%, #fff0f3, transparent 30%),
+    #fffdfa;
+  box-shadow: 0 20px 55px #a66d7e18, inset 0 0 0 6px #fff9;
+}
+
+.letter::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px dashed #e8cbd4;
+  border-radius: 23px;
+  pointer-events: none;
+}
+
+.letter.show {
+  display: block;
+  animation: appear .8s ease;
+}
+
+.letter-content {
+  position: relative;
+}
+
+.letter-content::before {
+  content: "❀";
+  display: block;
+  text-align: center;
+  margin: 0 auto 15px;
+  color: #d6a0ad;
+  font-size: 25px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.small-title {
+  text-align: center;
+  color: #b88795;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.letter h2 {
+  text-align: center;
+  font: italic 36px 'Playfair Display', serif;
+  color: #a66d7e;
+  margin: 15px 0 30px;
+}
+
+.letter p {
+  font-size: 14px;
+  line-height: 2.05;
+  margin-bottom: 19px;
+  color: #795e67;
+  text-align: left;
+}
+
+.letter p strong {
+  color: #a45f78;
+  font-weight: 700;
+}
+
+.divider {
+  text-align: center;
+  color: #d5a0ad;
+  margin: 32px 0;
+  letter-spacing: 8px;
+  font-size: 17px;
+}
+
+.signature {
+  max-width: 470px;
+  margin: auto;
+  text-align: center;
+  font: italic 23px/1.6 'Playfair Display', serif;
+  color: #a66d7e;
+}
+
+.names {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+
+.names span {
+  background: linear-gradient(135deg, #fff1f4, #fbe5eb);
+  border: 1px solid #efd1db;
+  box-shadow: 0 4px 12px #c88b9e16;
+  color: #a66d7e;
+  border-radius: 30px;
+  padding: 10px 21px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.prayer {
+  padding: 23px;
+  background: linear-gradient(135deg, #fff4f5, #fff9f3);
+  border: 1px solid #f1dce2;
+  border-radius: 18px;
+  text-align: center;
+  color: #956d78;
+  font: italic 16px/1.8 'Playfair Display', serif;
+  box-shadow: inset 0 0 0 4px #fff9;
+}
+
+.letter .footer {
+  margin-top: 24px;
+  letter-spacing: 1.5px;
+  font-size: 9px;
+}
+
+/* ALBUM KENANGAN */
+
+.gallery {
+  position: relative;
+  margin-top: 30px;
+  padding: 45px 28px 35px;
+  overflow: hidden;
+  border: 1px solid #efd8df;
+  border-radius: 34px;
+  background:
+    radial-gradient(circle at 0 0, #fff0f3, transparent 34%),
+    radial-gradient(circle at 100% 100%, #fff0e9, transparent 30%),
+    rgba(255,252,249,.97);
+  box-shadow: 0 22px 60px #a66d7e1c, inset 0 0 0 6px #fff9;
+  text-align: center;
+}
+
+.gallery::before {
+  content: "✿";
+  position: absolute;
+  top: 18px;
+  left: 23px;
+  color: #e7bfca;
+  font-size: 35px;
+  transform: rotate(-20deg);
+}
+
+.gallery::after {
+  content: "♡";
+  position: absolute;
+  right: 24px;
+  bottom: 20px;
+  color: #e7bfca;
+  font-size: 38px;
+  transform: rotate(15deg);
+}
+
+.gallery h2 {
+  font: italic 34px/1.3 'Playfair Display', serif;
+  color: #a66d7e;
+  margin: 18px 0 12px;
+}
+
+.gallery-desc {
+  max-width: 410px;
+  margin: 0 auto 30px;
+  font-size: 12px;
+  line-height: 2;
+  color: #987984;
+}
+
+.gallery-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 27px 22px;
+  align-items: start;
+}
+
+.gallery-item {
+  position: relative;
+  padding: 10px 10px 17px;
+  border: 1px solid #f0e5e3;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 8px 22px #9e61741c;
+  cursor: zoom-in;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.gallery-item::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  width: 53px;
+  height: 16px;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+  background: #e9c7ce;
+  opacity: .82;
+  box-shadow: 0 1px 2px #9e61741c;
+}
+
+.gallery-item:nth-child(even)::before {
+  background: #eadbc9;
+  transform: translateX(-50%) rotate(4deg);
+}
+
+.gallery-item:nth-child(odd) {
+  transform: rotate(-2deg);
+}
+
+.gallery-item:nth-child(even) {
+  transform: rotate(2deg);
+  margin-top: 20px;
+}
+
+.gallery-item:nth-child(3n) {
+  transform: rotate(1.5deg);
+}
+
+.gallery-item:hover {
+  transform: translateY(-9px) rotate(0) scale(1.025);
+  box-shadow: 0 17px 30px #9e617435;
+  z-index: 4;
+}
+
+.gallery-item img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  display: block;
+  object-fit: cover;
+  border-radius: 3px;
+  background: #f8dce4;
+  transition: filter .3s;
+}
+
+.gallery-item:hover img {
+  filter: saturate(1.08);
+}
+
+.gallery-item p {
+  margin-top: 14px;
+  color: #a66d7e;
+  font: italic 13px/1.5 'Playfair Display', serif;
+}
+
+.gallery-bottom {
+  position: relative;
+  z-index: 1;
+  margin-top: 35px;
+  padding: 20px 12px;
+  border-top: 1px dashed #e9cbd2;
+  border-bottom: 1px dashed #e9cbd2;
+  color: #a77b86;
+  font: italic 15px/1.8 'Playfair Display', serif;
+}
+
+.gallery-bottom span {
+  display: block;
+  margin-top: 8px;
+  color: #c58b9b;
+  font-size: 20px;
+}
+
+/* FOTO SAAT DIKLIK */
+
+.photo-viewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+  background: rgba(48, 29, 39, .94);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+}
+
+.photo-viewer.show {
+  display: flex;
+}
+
+.photo-viewer img {
+  max-width: min(90vw, 760px);
+  max-height: 82vh;
+  border: 9px solid #fffaf7;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 20px 70px #0005;
+  animation: photoPop .3s ease;
+}
+
+@keyframes photoPop {
+  from {
+    opacity: 0;
+    transform: scale(.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.photo-viewer button {
+  position: absolute;
+  top: 18px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  background: #ffffff20;
+  color: white;
+  font-size: 30px;
+  line-height: 1;
+  transition: background .2s;
+}
+
+.photo-viewer button:hover {
+  background: #ffffff40;
+}
+
+/* FOOTER */
+
+.footer {
+  text-align: center;
+  font-size: 10px;
+  color: #ad8290;
+  margin: 30px auto 40px;
+  letter-spacing: 1.5px;
+  line-height: 2.1;
+}
+
+.heart {
+  display: inline-block;
+  animation: pulse 1.4s infinite;
+  color: #d88fa2;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+/* HUJAN BUNGA */
+
+.fall {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  z-index: 10;
+  text-shadow: 0 2px 8px #d99eae55;
+  animation: falling linear forwards;
+}
+
+@keyframes falling {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 600px) {
+  .container {
+    width: min(93%, 460px);
+    margin: 20px auto;
+  }
+
+  .hero {
+    min-height: 390px;
+    padding: 55px 22px 45px;
+    border-radius: 30px;
+  }
+
+  .hero::before {
+    top: 15px;
+    left: 17px;
+    font-size: 29px;
+  }
+
+  .hero::after {
+    right: 18px;
+    bottom: 15px;
+    font-size: 34px;
+  }
+
+  .bow {
+    font-size: 49px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .intro {
+    font-size: 12px;
+  }
+
+  .letter {
+    padding: 39px 25px;
+    border-radius: 27px;
+  }
+
+  .letter h2 {
+    font-size: 31px;
+  }
+
+  .letter p {
+    font-size: 13px;
+    line-height: 1.95;
+  }
+
+  .gallery {
+    padding: 38px 16px 28px;
+    border-radius: 28px;
+  }
+
+  .gallery h2 {
+    font-size: 27px;
+  }
+
+  .gallery-grid {
+    gap: 21px 13px;
+  }
+
+  .gallery-item {
+    padding: 7px 7px 13px;
+  }
+
+  .gallery-item p {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+<!-- HALAMAN PEMBUKA -->
+
+<section class="hero">
+
+  <div class="bow">🎀</div>
+
+  <div class="eyebrow">
+    A LITTLE GIFT FOR YOU
+  </div>
+
+  <h1>
+    Untuk Mama,<br>
+    dengan segenap cinta.
+  </h1>
+
+  <p class="intro">
+    Ada hadiah kecil yang ingin kita sampaikan.
+    Mungkin sederhana, tetapi dibuat dengan
+    cinta yang begitu besar.
+  </p>
+
+  <button class="open-btn" id="openBtn">
+    Buka surat kecil kita ♡
+  </button>
+
+  <div class="hint">
+    Sentuh tombolnya, Ma. Ada cinta menunggumu ✿
+  </div>
+
+  <div class="decor">✧ ♡ ✿ ♡ ✧</div>
+
+</section>
+
+
+<!-- SURAT UNTUK MAMA -->
+
+<section class="letter" id="letter">
+
+<div class="letter-content">
+
+  <div class="small-title">
+    A LETTER FROM YOUR THREE CHILDREN
+  </div>
+
+  <h2>Untuk Mama tersayang,</h2>
+
+  <p>
+    Ma, pernah nggak Mama kepikiran kalau selama ini kita sebenarnya suka
+    perhatiin hal-hal kecil tentang Mama? Mungkin kita memang nggak selalu
+    bilang, bahkan sering kali terlalu sibuk sama dunia masing-masing.
+    Tapi kita tahu, ada banyak hal yang Mama lakuin, banyak capek yang
+    Mama simpan sendiri, dan banyak keinginan yang mungkin Mama tunda
+    cuma supaya anak-anak Mama bisa punya kehidupan yang lebih baik.
+  </p>
+
+  <p>
+    Kita mungkin nggak pernah benar-benar tahu seberapa berat hari-hari
+    yang Mama jalanin. Berapa kali Mama ngerasa capek, berapa banyak hal
+    yang Mama pikirin sebelum tidur, atau berapa banyak kekhawatiran
+    yang Mama pendam supaya kita nggak ikut kepikiran. Yang kita tahu,
+    Mama selalu berusaha kelihatan baik-baik aja. Selalu berusaha
+    nyukupin kebutuhan kita, selalu berusaha ada, dan selalu mikirin kita,
+    bahkan saat mungkin Mama sendiri juga butuh diperhatiin.
+  </p>
+
+  <p>
+    Ma, makasih ya sudah berjuang sejauh ini. Makasih sudah membesarkan
+    tiga anak dengan segala tingkah dan kebutuhan yang beda-beda. Makasih
+    karena selalu jadi tempat kita minta ini itu, cerita, ngeluh, bahkan
+    kadang bikin Mama pusing. Maaf ya, Ma, kalau selama ini kita lebih
+    sering minta daripada sadar betapa banyak yang sudah Mama kasih.
+  </p>
+
+  <p>
+    Sekarang Mas dan Mbak sudah merantau buat kuliah. Kita mulai belajar
+    ngurus semuanya sendiri, mulai dari hal-hal kecil yang dulu terasa
+    gampang karena ada Mama. Baru sekarang kita makin ngerti, ternyata
+    hal-hal sederhana yang Mama lakuin setiap hari itu berarti banget.
+    Sesuatu yang dulu tinggal kita nikmatin, sekarang harus kita usahain
+    sendiri. Kadang sampai kepikiran, kok Mama bisa, ya, ngurus banyak
+    hal sekaligus buat kita selama ini?
+  </p>
+
+  <p>
+    Sementara Dede masih kecil, masih kelas satu SD, masih butuh banyak
+    perhatian dan kasih sayang Mama. Kita tahu, perjuangan Mama belum
+    selesai. Saat dua anak Mama mulai pergi buat ngejar cita-cita, masih
+    ada satu anak kecil yang tumbuh dan butuh Mama di rumah.
+  </p>
+
+  <p>
+    Ma, kalau boleh jujur, kita pengin banget suatu hari nanti Mama nggak
+    perlu terlalu banyak mikirin kebutuhan kita. Kita pengin Mama bisa
+    beli sesuatu yang Mama suka tanpa harus mikir berkali-kali, bisa
+    istirahat tanpa kepikiran ini itu, bisa jalan-jalan, dan punya waktu
+    buat diri Mama sendiri. Kita pengin Mama juga bisa menikmati hidup,
+    bukan cuma sibuk memastikan anak-anak Mama baik-baik aja.
+  </p>
+
+  <p>
+    Kalau selama ini ada banyak hal yang belum sempat Mama beli buat diri
+    sendiri, banyak keinginan yang harus Mama tunda, atau banyak mimpi
+    yang harus Mama simpan demi kita, semoga suatu hari nanti kita bisa
+    jadi salah satu alasan Mama buat mewujudkan semuanya.
+  </p>
+
+  <p>
+    Kita memang belum bisa bales semua yang sudah Mama lakuin sekarang.
+    Belum bisa ganti setiap capek Mama, belum bisa balikin waktu yang
+    sudah Mama habiskan buat membesarkan kita. Tapi kita pengin Mama tahu,
+    semua perjuangan itu nggak pernah sia-sia. Kita lihat, kita rasain,
+    dan kita nggak akan lupa.
+  </p>
+
+  <p>
+    Ma, jangan ngerasa harus selalu kuat, ya. Kalau capek, istirahat.
+    Kalau sedih, cerita. Kalau pengin dimanja, bilang aja. Mama nggak
+    harus selalu jadi orang yang paling kuat di rumah. Sesekali, biarin
+    kita yang khawatirin Mama. Biar kita yang nanya, "Mama udah makan
+    belum?", "Mama capek, ya?", atau sekadar nanya, "Hari ini Mama
+    bahagia nggak?"
+  </p>
+
+  <p>
+    Satu hal lagi, Ma. Jangan pernah ngerasa sendirian cuma karena Mas
+    dan Mbak sekarang jauh. Jarak memang bikin kita nggak bisa setiap
+    hari meluk Mama, tapi nggak pernah bikin rasa sayang kita ikut
+    menjauh. Dan Dede yang masih ada di rumah, semoga selalu jadi teman
+    kecil Mama yang bikin hari-hari Mama lebih ramai dan penuh tawa.
+  </p>
+
+  <p>
+    Semoga Allah membalas setiap tetes keringat Mama, setiap doa yang
+    Mama panjatkan, setiap air mata yang Mama sembunyikan, dan setiap
+    kebaikan yang mungkin nggak pernah kita tahu. Semoga Allah selalu
+    jaga Mama, kasih kesehatan, rezeki yang luas, hati yang tenang, dan
+    kebahagiaan yang selama ini sering Mama utamain buat kita.
+  </p>
+
+  <p>
+    <strong>Ma, makasih sudah mengusahakan banyak hal buat kita, bahkan
+    saat mungkin Mama harus mengesampingkan banyak hal buat diri Mama
+    sendiri.</strong>
+  </p>
+
+  <p>
+    Kalau suatu hari nanti kita berhasil jadi seseorang, jangan lupa
+    bahwa ada nama Mama di balik setiap langkah yang berhasil kita tempuh.
+  </p>
+
+  <p>
+    Kita sayang Mama. Banyak banget. Maaf kalau selama ini kita belum
+    cukup sering bilang langsung.
+  </p>
+
+  <div class="divider">✿ ♡ ✿</div>
+
+  <div class="signature">
+    Sekarang, giliran kita yang pengin mengusahakan banyak hal buat Mama.
+    <span class="heart">♥</span>
+  </div>
+
+  <div class="names">
+    <span>Mas</span>
+    <span>Mbak</span>
+    <span>Dede</span>
+  </div>
+
+  <div class="prayer">
+    “Semoga Allah selalu jaga Mama, sebagaimana Mama selalu berusaha
+    menjaga dan menyayangi kita.”
+  </div>
+
+  <div class="footer">
+    HAPPY MOTHER'S DAY · DARI MAS, MBAK & DEDE
+  </div>
+
+</div>
+</section>
+
+
+<!-- GALERI 14 KENANGAN -->
+
+<section class="gallery">
+
+  <div class="eyebrow">OUR PRECIOUS MEMORIES</div>
+
+  <h2>Sepenggal cerita bersama Mama ♡</h2>
+
+  <p class="gallery-desc">
+    Empat belas potongan kenangan sederhana,
+    yang akan selalu punya tempat istimewa
+    di hati kita.
+  </p>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-1.jpg" alt="Kenangan 1">
+      <p>Our little happiness ♡</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-2.jpg" alt="Kenangan 2">
+      <p>My favorite people</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-3.jpg" alt="Kenangan 3">
+      <p>Always together</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-4.jpg" alt="Kenangan 4">
+      <p>A memory to keep</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-5.jpg" alt="Kenangan 5">
+      <p>Home is wherever you are</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-6.jpg" alt="Kenangan 6">
+      <p>Little moments, big love</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-7.jpg" alt="Kenangan 7">
+      <p>Forever grateful</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-8.jpg" alt="Kenangan 8">
+      <p>My sweetest memories</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-9.jpg" alt="Kenangan 9">
+      <p>Love in every moment</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-10.jpg" alt="Kenangan 10">
+      <p>Us, forever and always ♡</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-11.jpg" alt="Kenangan 11">
+      <p>My forever home</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-12.jpg" alt="Kenangan 12">
+      <p>Endless love for you</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-13.jpg" alt="Kenangan 13">
+      <p>Precious little moments</p>
+    </div>
+
+    <div class="gallery-item" onclick="viewPhoto(this)">
+      <img src="foto-14.jpg" alt="Kenangan 14">
+      <p>Forever our favorite person ♡</p>
+    </div>
+
+  </div>
+
+  <div class="gallery-bottom">
+    Some moments become memories,<br>
+    but some people become home.
+    <span>✿ ♡ ✿</span>
+  </div>
+
+</section>
+
+
+<!-- PEMBESAR FOTO -->
+
+<div class="photo-viewer" id="photoViewer"
+     onclick="closePhoto()">
+
+  <button aria-label="Tutup foto"
+          onclick="closePhoto()">×</button>
+
+  <img id="largePhoto" src="" alt="Foto kenangan" onclick="event.stopPropagation()">
+
+</div>
+
+
+<!-- PENUTUP -->
+
+<div class="footer">
+  MADE WITH LOVE ♡<br>
+  KHUSUS UNTUK MAMA, DARI MAS, MBAK & DEDE 🎀
+</div>
+
+</main>
+
+
+<script>
+
+/* BUKA SURAT */
+
+const openBtn = document.getElementById("openBtn");
+const letter = document.getElementById("letter");
+
+openBtn.addEventListener("click", function() {
+
+  letter.classList.add("show");
+
+  openBtn.innerHTML = "Surat sudah terbuka ♡";
+  openBtn.disabled = true;
+
+  letter.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+
+  /* HUJAN BUNGA */
+
+  const symbols = ["♡", "✿", "♥", "✧", "❀"];
+  const colors = ["#d99eae", "#e7b8c2", "#c58a9b"];
+
+  for (let i = 0; i < 35; i++) {
+
+    const item = document.createElement("span");
+
+    item.className = "fall";
+
+    item.textContent =
+      symbols[Math.floor(Math.random() * symbols.length)];
+
+    item.style.left = Math.random() * 100 + "vw";
+
+    item.style.animationDuration =
+      (3 + Math.random() * 4) + "s";
+
+    item.style.fontSize =
+      (12 + Math.random() * 17) + "px";
+
+    item.style.color =
+      colors[Math.floor(Math.random() * colors.length)];
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 7500);
+  }
+
+});
+
+
+/* PERBESAR FOTO */
+
+function viewPhoto(item) {
+
+  const img = item.querySelector("img");
+
+  document.getElementById("largePhoto").src = img.src;
+
+  document.getElementById("photoViewer")
+    .classList.add("show");
+
+}
+
+function closePhoto() {
+
+  document.getElementById("photoViewer")
+    .classList.remove("show");
+
+}
+
+/* TUTUP FOTO DENGAN TOMBOL ESC */
+
+document.addEventListener("keydown", function(event) {
+
+  if (event.key === "Escape") {
+    closePhoto();
+  }
+
+});
+
+</script>
+
+</body>
+</html>
